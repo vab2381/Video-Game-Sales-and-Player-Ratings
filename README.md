@@ -40,4 +40,4 @@ The slice supports historical comparisons under its documented row grain and mis
 
 ## Project materials
 
-- [Analysis notebook](video_game_market_analysis_EN.ipynb)
+- [English notebook overview](video_game_market_analysis_EN.ipynb)
