@@ -1,6 +1,6 @@
-# Video Game Market Analysis
+# Preparing Video Game Data for Market Analysis
 
-[Русская версия](README_RU.md) · [**Open notebook**](video_game_market_analysis_EN.ipynb)
+[Русская версия](README_RU.md) · [**Full analysis in Russian**](video_game_market_analysis_RU.ipynb) · [English notebook overview](video_game_market_analysis_EN.ipynb)
 
 ## Business objective
 

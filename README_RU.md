@@ -1,6 +1,6 @@
-# Анализ рынка видеоигр
+# Подготовка данных для анализа рынка видеоигр
 
-[English version](README.md) · [**Открыть тетрадку**](video_game_market_analysis_RU.ipynb)
+[English version](README.md) · [**Открыть полный анализ**](video_game_market_analysis_RU.ipynb)
 
 ## Исходная задача
 
